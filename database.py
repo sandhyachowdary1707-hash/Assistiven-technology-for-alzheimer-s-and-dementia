@@ -69,6 +69,7 @@ def seed_data(conn: sqlite3.Connection) -> None:
     # 3. Tasks (Daily Routines)
     tasks = [
         (person_id, "Have morning tea & toast", "08:30", 127, 10, 2, 45, 0),
+        
         (person_id, "Take morning blood pressure medication", "09:00", 127, 10, 2, 60, 1),
         (person_id, "Have your lunch", "12:30", 127, 10, 2, 60, 1),
         (person_id, "Afternoon walk in the garden", "15:30", 31, 15, 2, 60, 0),
