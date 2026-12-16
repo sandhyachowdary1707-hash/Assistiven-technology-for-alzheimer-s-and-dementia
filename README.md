@@ -4,7 +4,7 @@ A calm, easy-to-use **daily-living assistant web application** built for people 
 
 ---
 
-## What Is This Project About? (In Simple Words)
+## What Is This Project About?
 
 ### The Problem
 People living with memory loss often forget everyday essentials—like taking blood pressure medication, eating meals on time, or going for a walk. Standard smartphone reminders are cluttered, confusing, and easy to dismiss by mistake. Meanwhile, family caregivers feel constant anxiety and often either check in too much or miss warning signs when routines slip.
