@@ -1,3 +1,4 @@
+![Uploading Screenshot 2026-12-16 at 6.08.16 PM.png…]()
 # Assistive Technology for Alzheimer's and Dementia
 
 A calm, easy-to-use **daily-living assistant web application** built for people living with early-stage Alzheimer's or dementia and their family caregivers.
