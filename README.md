@@ -78,7 +78,6 @@ This application gives **both the person and their caregiver** a simple, stress-
 ├── tests/
 │   └── test_reminder_engine.py # 10 unit tests (T1–T10)
 └── docs/
-    ├── implementation_plan.md
     ├── build_full_ipr_doc.py
     ├── capture_and_update_screenshots.py
     └── assets/              # Prototype figures and screen captures
