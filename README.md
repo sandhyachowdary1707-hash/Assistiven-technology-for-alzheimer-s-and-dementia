@@ -1,6 +1,6 @@
 # Assistive Technology for Alzheimer's and Dementia
 
-<img width="2922" height="1618" alt="image" src="https://github.com/user-attachments/assets/974e009b-46c0-406c-8b89-9f8da82bb188" />
+<img width="1470" height="918" alt="Screenshot 2026-12-17 at 11 43 58 AM" src="https://github.com/user-attachments/assets/9de45abc-86fa-431f-9e26-148835864a58" />
 
 A calm, easy-to-use **daily-living assistant web application** built for people living with early-stage Alzheimer's or dementia and their family caregivers.
 
